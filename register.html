@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Register Form</title>
+    <title>Register</title>
   </head>
 
   <body>
@@ -11,45 +11,66 @@
       <fieldset>
         <legend>ข้อมูลส่วนตัว</legend>
 
-        <label for="fname">ชื่อจริง:</label>
-        <input type="text" id="fname" name="firstname" required />
-        <br /><br />
+        <table>
+          <tr>
+            <td><label for="fname">ชื่อจริง:</label></td>
+            <td><input type="text" id="fname" name="firstname" required /></td>
 
-        <label for="lname">นามสกุล:</label>
-        <input type="text" id="lname" name="lastname" required />
-        <br /><br />
+            <td><label for="lname">นามสกุล:</label></td>
+            <td><input type="text" id="lname" name="lastname" required /></td>
+          </tr>
 
-        <label for="email">อีเมล:</label>
-        <input type="email" id="email" name="email" required />
-        <br /><br />
+          <tr>
+            <td><label for="email">อีเมล:</label></td>
+            <td><input type="email" id="email" name="email" required /></td>
 
-        <label for="birth">วันเกิด:</label>
-        <input type="date" id="birth" name="birthdate" />
-        <br /><br />
+            <td><label for="bdate">วันเกิด:</label></td>
+            <td><input type="date" id="bdate" name="birthdate" /></td>
+          </tr>
 
-        <label>เพศ:</label>
-        <input type="radio" name="gender" value="ชาย" /> ชาย
-        <input type="radio" name="gender" value="หญิง" /> หญิง
-        <input type="radio" name="gender" value="อื่นๆ" /> อื่นๆ <br /><br />
+          <tr>
+            <td><label>เพศ:</label></td>
+            <td colspan="3">
+              <input type="radio" name="gender" value="ชาย" /> ชาย
+              <input type="radio" name="gender" value="หญิง" /> หญิง
+              <input type="radio" name="gender" value="อื่นๆ" /> อื่นๆ
+            </td>
+          </tr>
 
-        <label for="country">ประเทศ:</label>
-        <select id="country" name="country">
-          <option value="">เลือก...</option>
-          <option value="th">ไทย</option>
-          <option value="us">สหรัฐอเมริกา</option>
-          <option value="jp">ญี่ปุ่น</option>
-        </select>
-        <br /><br />
+          <tr>
+            <td><label for="country">ประเทศ:</label></td>
+            <td colspan="3">
+              <select id="country" name="country">
+                <option value="">-- เลือกประเทศ --</option>
+                <option value="ไทย">ไทย</option>
+                <option value="สหรัฐ">สหรัฐอเมริกา</option>
+                <option value="ญี่ปุ่น">ญี่ปุ่น</option>
+              </select>
+            </td>
+          </tr>
 
-        <label for="info">ข้อมูลเพิ่มเติม:</label><br />
-        <textarea id="info" name="additional"></textarea>
-        <br /><br />
+          <tr>
+            <td><label for="info">ข้อมูลเพิ่มเติม:</label></td>
+            <td colspan="3">
+              <textarea
+                id="info"
+                name="additional"
+                rows="4"
+                cols="40"
+              ></textarea>
+            </td>
+          </tr>
 
-        <input type="checkbox" id="agree" required />
-        <label for="agree">ยอมรับเงื่อนไข</label>
+          <tr>
+            <td></td>
+            <td colspan="3">
+              <input type="checkbox" id="agree" required />
+              <label for="agree">ฉันยอมรับเงื่อนไขการใช้บริการ</label>
+            </td>
+          </tr>
+        </table>
       </fieldset>
 
-      <br />
       <button type="submit">ส่งข้อมูล</button>
       <button type="reset">ยกเลิก</button>
     </form>
