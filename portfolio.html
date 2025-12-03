@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio ของฉัน แสดงทักษะและผลงานต่างๆ"
+    />
+    <title>My Portfolio</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="portfolio.html">ผลงาน</a></li>
+          <li><a href="#contact">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- About Section -->
+      <section id="about">
+        <h2>About Me</h2>
+
+        <picture>
+          <source srcset="me-large.jpg" media="(min-width: 800px)" />
+          <source srcset="me-small.jpg" media="(max-width: 799px)" />
+          <img src="me-small.jpg" alt="รูปภาพของฉัน" width="200" />
+        </picture>
+
+        <p>ฉันเป็นนักพัฒนาเว็บที่สนใจ HTML, CSS, และ JavaScript</p>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section id="projects">
+        <h2>My Projects</h2>
+
+        <figure>
+          <img src="project1.jpg" alt="โปรเจค 1" width="200" />
+          <figcaption>Project 1 – เว็บไซต์แนะนำตัว</figcaption>
+        </figure>
+
+        <figure>
+          <img src="project2.jpg" alt="โปรเจค 2" width="200" />
+          <figcaption>Project 2 – ระบบจัดการสินค้า</figcaption>
+        </figure>
+      </section>
+
+      <!-- Skills Table -->
+      <section>
+        <h2>Skills</h2>
+        <table border="1" cellpadding="8">
+          <tr>
+            <th>ทักษะ</th>
+            <th>ระดับ</th>
+          </tr>
+          <tr>
+            <td>HTML</td>
+            <td>Advanced</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Intermediate</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="POST">
+          <label for="name">ชื่อ:</label>
+          <input type="text" id="name" required /><br /><br />
+
+          <label for="email">อีเมล:</label>
+          <input type="email" id="email" required /><br /><br />
+
+          <label for="msg">ข้อความ:</label><br />
+          <textarea id="msg" rows="5"></textarea><br /><br />
+
+          <button type="submit">ส่งข้อความ</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 My Portfolio</p>
+    </footer>
+  </body>
+</html>
